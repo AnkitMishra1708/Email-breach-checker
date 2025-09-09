@@ -1,0 +1,180 @@
+{
+  "alice@gmail.com": [
+    { "site": "Facebook", "date": "2019-04-01", "data": "Emails, Passwords" },
+    {
+      "site": "LinkedIn",
+      "date": "2021-06-15",
+      "data": "Emails, Phone Numbers"
+    }
+  ],
+  "bob@yahoo.com": [
+    { "site": "Adobe", "date": "2013-10-03", "data": "Passwords, Usernames" }
+  ],
+  "tastypotato@gmail.com": [
+    { "site": "Facebook", "date": "2006-08-17", "data": "Passwords, Usernames" }
+  ],
+  "charlie@outlook.com": [
+    { "site": "MySpace", "date": "2008-07-12", "data": "Emails, Passwords" }
+  ],
+  "david@gmail.com": [
+    { "site": "Canva", "date": "2019-05-24", "data": "Emails, Passwords" }
+  ],
+  "emma@hotmail.com": [
+    { "site": "Dropbox", "date": "2012-07-01", "data": "Emails, Passwords" }
+  ],
+  "frank@gmail.com": [
+    { "site": "LinkedIn", "date": "2012-05-17", "data": "Emails, Passwords" }
+  ],
+  "grace@yahoo.com": [
+    { "site": "Zynga", "date": "2019-09-12", "data": "Emails, Passwords" }
+  ],
+  "henry@protonmail.com": [
+    { "site": "Tumblr", "date": "2013-02-04", "data": "Emails, Passwords" }
+  ],
+  "isabel@gmail.com": [
+    { "site": "Twitter", "date": "2018-05-14", "data": "Emails, Phone Numbers" }
+  ],
+  "jack@outlook.com": [
+    { "site": "Adobe", "date": "2013-10-03", "data": "Passwords, Usernames" }
+  ],
+  "kate@yahoo.com": [
+    { "site": "Canva", "date": "2019-05-24", "data": "Emails, Passwords" }
+  ],
+  "liam@gmail.com": [
+    { "site": "Dropbox", "date": "2012-07-01", "data": "Emails, Passwords" }
+  ],
+  "mia@hotmail.com": [
+    {
+      "site": "LinkedIn",
+      "date": "2021-06-15",
+      "data": "Emails, Phone Numbers"
+    }
+  ],
+  "noah@gmail.com": [
+    { "site": "Twitter", "date": "2018-05-14", "data": "Emails, Phone Numbers" }
+  ],
+  "olivia@yahoo.com": [
+    { "site": "MySpace", "date": "2008-07-12", "data": "Emails, Passwords" }
+  ],
+  "peter@outlook.com": [
+    { "site": "Zynga", "date": "2019-09-12", "data": "Emails, Passwords" }
+  ],
+  "quinn@gmail.com": [
+    { "site": "Facebook", "date": "2019-04-01", "data": "Emails, Passwords" }
+  ],
+  "rachel@hotmail.com": [
+    { "site": "Tumblr", "date": "2013-02-04", "data": "Emails, Passwords" }
+  ],
+  "sam@yahoo.com": [
+    { "site": "Adobe", "date": "2013-10-03", "data": "Passwords, Usernames" }
+  ],
+  "tina@gmail.com": [
+    { "site": "Dropbox", "date": "2012-07-01", "data": "Emails, Passwords" }
+  ],
+  "ursula@outlook.com": [
+    {
+      "site": "LinkedIn",
+      "date": "2021-06-15",
+      "data": "Emails, Phone Numbers"
+    }
+  ],
+  "victor@gmail.com": [
+    { "site": "Twitter", "date": "2018-05-14", "data": "Emails, Phone Numbers" }
+  ],
+  "wade@yahoo.com": [
+    { "site": "MySpace", "date": "2008-07-12", "data": "Emails, Passwords" }
+  ],
+  "xavier@hotmail.com": [
+    { "site": "Canva", "date": "2019-05-24", "data": "Emails, Passwords" }
+  ],
+  "yara@gmail.com": [
+    { "site": "Zynga", "date": "2019-09-12", "data": "Emails, Passwords" }
+  ],
+  "zane@protonmail.com": [
+    { "site": "Tumblr", "date": "2013-02-04", "data": "Emails, Passwords" }
+  ],
+
+  "alan@gmail.com": [
+    { "site": "Adobe", "date": "2013-10-03", "data": "Passwords, Usernames" }
+  ],
+  "bella@yahoo.com": [
+    { "site": "Dropbox", "date": "2012-07-01", "data": "Emails, Passwords" }
+  ],
+  "carl@outlook.com": [
+    { "site": "LinkedIn", "date": "2012-05-17", "data": "Emails, Passwords" }
+  ],
+  "daisy@gmail.com": [
+    { "site": "Facebook", "date": "2019-04-01", "data": "Emails, Passwords" }
+  ],
+  "ethan@hotmail.com": [
+    { "site": "Twitter", "date": "2018-05-14", "data": "Emails, Phone Numbers" }
+  ],
+  "fiona@gmail.com": [
+    { "site": "Zynga", "date": "2019-09-12", "data": "Emails, Passwords" }
+  ],
+  "george@yahoo.com": [
+    { "site": "Tumblr", "date": "2013-02-04", "data": "Emails, Passwords" }
+  ],
+  "hannah@gmail.com": [
+    { "site": "Canva", "date": "2019-05-24", "data": "Emails, Passwords" }
+  ],
+  "ian@outlook.com": [
+    { "site": "MySpace", "date": "2008-07-12", "data": "Emails, Passwords" }
+  ],
+  "julia@hotmail.com": [
+    { "site": "Dropbox", "date": "2012-07-01", "data": "Emails, Passwords" }
+  ],
+  "kevin@gmail.com": [
+    { "site": "Adobe", "date": "2013-10-03", "data": "Passwords, Usernames" }
+  ],
+  "linda@yahoo.com": [
+    {
+      "site": "LinkedIn",
+      "date": "2021-06-15",
+      "data": "Emails, Phone Numbers"
+    }
+  ],
+  "mark@protonmail.com": [
+    { "site": "Facebook", "date": "2019-04-01", "data": "Emails, Passwords" }
+  ],
+  "nina@gmail.com": [
+    { "site": "Twitter", "date": "2018-05-14", "data": "Emails, Phone Numbers" }
+  ],
+  "oscar@yahoo.com": [
+    { "site": "Tumblr", "date": "2013-02-04", "data": "Emails, Passwords" }
+  ],
+  "paula@outlook.com": [
+    { "site": "Zynga", "date": "2019-09-12", "data": "Emails, Passwords" }
+  ],
+  "roger@gmail.com": [
+    { "site": "Canva", "date": "2019-05-24", "data": "Emails, Passwords" }
+  ],
+  "sophia@hotmail.com": [
+    {
+      "site": "LinkedIn",
+      "date": "2021-06-15",
+      "data": "Emails, Phone Numbers"
+    }
+  ],
+  "tom@gmail.com": [
+    { "site": "Dropbox", "date": "2012-07-01", "data": "Emails, Passwords" }
+  ],
+  "uma@yahoo.com": [
+    { "site": "MySpace", "date": "2008-07-12", "data": "Emails, Passwords" }
+  ],
+  "vivian@outlook.com": [
+    { "site": "Adobe", "date": "2013-10-03", "data": "Passwords, Usernames" }
+  ],
+  "will@gmail.com": [
+    { "site": "Twitter", "date": "2018-05-14", "data": "Emails, Phone Numbers" }
+  ],
+  "xena@hotmail.com": [
+    { "site": "Canva", "date": "2019-05-24", "data": "Emails, Passwords" }
+  ],
+  "yusuf@gmail.com": [
+    { "site": "Zynga", "date": "2019-09-12", "data": "Emails, Passwords" }
+  ],
+  "zoe@yahoo.com": [
+    { "site": "Dropbox", "date": "2012-07-01", "data": "Emails, Passwords" }
+  ]
+}
